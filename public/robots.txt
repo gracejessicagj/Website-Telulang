@@ -1,0 +1,16 @@
+# Robots.txt for TELULANG Website
+# Allow all search engines to index the website
+
+User-agent: *
+Allow: /
+
+# Disallow admin or private directories (if any)
+Disallow: /admin/
+Disallow: /.vercel/
+Disallow: /node_modules/
+
+# Sitemap location
+Sitemap: https://website-telulang.vercel.app/sitemap.xml
+
+# Crawl-delay (optional, helps prevent server overload)
+Crawl-delay: 1

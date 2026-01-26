@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://website-telulang.vercel.app/</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/telulang/TelulangNoBG.png</image:loc>
+      <image:title>TELULANG Logo - Telkom University Innovation Team</image:title>
+      <image:caption>Logo tim inovasi TELULANG dari Telkom University Bandung</image:caption>
+    </image:image>
+  </url>
+  
+  <!-- Team Section -->
+  <url>
+    <loc>https://website-telulang.vercel.app/#team</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Achievements Section -->
+  <url>
+    <loc>https://website-telulang.vercel.app/#achievements</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Innovation 3D Section -->
+  <url>
+    <loc>https://website-telulang.vercel.app/#innovation</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

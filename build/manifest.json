@@ -1,0 +1,35 @@
+{
+  "name": "TELULANG - Tim Inovasi Telkom University",
+  "short_name": "TELULANG",
+  "description": "Tim petualang inovasi dari Telkom University Bandung yang mentransformasi ide menjadi solusi digital bermakna",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#EF4444",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "id",
+  "dir": "ltr",
+  "categories": ["education", "technology", "innovation"],
+  "icons": [
+    {
+      "src": "https://ik.imagekit.io/telulang/TelulangNoBG.png?tr=w-192,h-192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://ik.imagekit.io/telulang/TelulangNoBG.png?tr=w-512,h-512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://ik.imagekit.io/telulang/Team_Gacor.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg"
+    }
+  ]
+}
