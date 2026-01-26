@@ -15,6 +15,7 @@ A modern, interactive premium portfolio website built with React, TypeScript, an
 - [Available Scripts](#available-scripts)
 - [Components](#components)
 - [Attributions](#attributions)
+- [Deployment](#deployment)
 
 ## 🎯 Overview
 
@@ -398,6 +399,100 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📧 Support
 
 For support, please open an issue on the GitHub repository: [Website-Telulang Issues](https://github.com/Thbetyfu/Website-Telulang/issues)
+
+## 📦 Deployment
+
+### Deploy to Vercel
+
+Website ini sudah dikonfigurasi untuk deploy ke Vercel dengan mudah. Ikuti langkah-langkah berikut:
+
+#### Option 1: Deploy via GitHub (Recommended)
+
+1. **Push project ke GitHub repository**
+   ```powershell
+   git add .
+   git commit -m "feat: Add Vercel deployment configuration"
+   git push origin main
+   ```
+
+2. **Import project ke Vercel**
+   - Kunjungi [vercel.com](https://vercel.com)
+   - Login dengan GitHub account Anda
+   - Klik "Add New Project"
+   - Import repository `Website-Telulang`
+
+3. **Configure project settings** (Optional - sudah auto-detect)
+   - Framework Preset: **Vite**
+   - Build Command: `npm run build`
+   - Output Directory: `dist`
+   - Install Command: `npm install --legacy-peer-deps`
+
+4. **Deploy**
+   - Klik "Deploy"
+   - Tunggu proses build selesai (±2-3 menit)
+   - Website Anda akan live dengan URL: `https://website-telulang.vercel.app`
+
+#### Option 2: Deploy via Vercel CLI
+
+1. **Install Vercel CLI**
+   ```powershell
+   npm install -g vercel
+   ```
+
+2. **Login ke Vercel**
+   ```powershell
+   vercel login
+   ```
+
+3. **Deploy project**
+   ```powershell
+   # Deploy to preview
+   vercel
+   
+   # Deploy to production
+   vercel --prod
+   ```
+
+#### Environment Variables (Jika diperlukan)
+
+Jika project menggunakan API keys atau secrets:
+
+1. Buat file `.env.local` (tidak akan ter-commit ke Git)
+2. Tambahkan variables di Vercel Dashboard:
+   - Go to Project Settings → Environment Variables
+   - Add your variables (e.g., `VITE_API_KEY`, `VITE_API_URL`)
+
+#### Post-Deployment Checklist
+
+✅ Verifikasi semua asset ter-load dengan benar (images, 3D models)  
+✅ Test responsive design di berbagai devices  
+✅ Check 3D model rendering (OBJModelViewer)  
+✅ Verify PixelBlast effect berfungsi dengan baik  
+✅ Test performance (Lighthouse score)  
+✅ Setup custom domain (optional)  
+
+#### Custom Domain Setup
+
+1. Go to Vercel Dashboard → Your Project → Settings → Domains
+2. Add your custom domain (e.g., `telulang.com`)
+3. Update DNS records di domain provider Anda
+4. Tunggu DNS propagation (±24 jam)
+
+#### Automatic Deployments
+
+Setelah connected dengan GitHub, setiap push ke branch `main` akan otomatis trigger deployment baru di Vercel.
+
+- **Production**: Push ke `main` branch
+- **Preview**: Push ke branch lain atau buat Pull Request
+
+#### Monitoring & Analytics
+
+Vercel menyediakan built-in analytics untuk:
+- Performance metrics (Web Vitals)
+- Traffic overview
+- Function logs (jika ada serverless functions)
+
+Access via: Vercel Dashboard → Your Project → Analytics
 
 ---
 
