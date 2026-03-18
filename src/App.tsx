@@ -147,6 +147,26 @@ export default function App() {
       twitter: 'https://twitter.com',
       instagram: 'https://www.instagram.com/ibnhfdz7_?igsh=ejhidHY5ZjQ3Y2V6'
     },
+        {
+      name: 'Grace Jessica',
+      role: 'Researcher',
+      image: 'src/Images/WhatsApp Image 2026-03-14 at 21.26.01.jpeg',
+      bio: 'Penjelajah data yang bertugas mengidentifikasi peluang inovasi tersembunyi melalui riset mendalam dan user journey mapping.',
+      email: 'grace@company.com',
+      linkedin: 'https://linkedin.com',
+      twitter: 'https://twitter.com',
+      instagram: 'https://www.instagram.com/_luvvgxo?igsh=MWt4bTViYnAwMXgwbg%3D%3D&utm_source=qr'
+    },
+        {
+      name: 'Fanan Agfian Mozart',
+      role: 'Designer and Editor',
+      image: 'src/Images/mozart.png',
+      bio: 'Arsitek pengalaman yang fokus pada empati desain untuk mentransformasi konsep abstrak menjadi solusi digital yang fungsional dan bermakna.',
+      email: 'fanan@company.com',
+      linkedin: 'https://linkedin.com',
+      twitter: 'https://twitter.com',
+      instagram: 'https://www.instagram.com/mozartzxx?igsh=bHFuMzF5cGQ5YWFz'
+    },
   ];
 
   return (
